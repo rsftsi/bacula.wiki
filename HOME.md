@@ -5,3 +5,4 @@
 ## [3. HowTo change database password](https://github.com/rsftsi/bacula/wiki/3.-HowTo-change-database-password)
 ## [4. Restore without Catalog or database](https://github.com/rsftsi/bacula/wiki/4.-Restore-without-Catalog-or-database)
 ## [9. Re-initializing the Catalog database](https://github.com/rsftsi/bacula/wiki/9.-Re-initializing-the-Catalog-database)
+## [SOURCES](https://github.com/rsftsi/bacula/wiki/SOURCES)
