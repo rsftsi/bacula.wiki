@@ -2,5 +2,5 @@
 
 ## [1. HowTo install bacula](https://github.com/rsftsi/bacula/wiki/1.-HowTo-install-bacula)
 ## [2. Backup strategy](https://github.com/rsftsi/bacula/wiki/2.-Backup-Retention-Strategy)
-## 3. HowTo change database password
+## [3. HowTo change database password](https://github.com/rsftsi/bacula/wiki/3.-HowTo-change-database-password)
 ## 4. Restore without Catalog or database
